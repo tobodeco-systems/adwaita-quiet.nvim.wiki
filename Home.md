@@ -12,3 +12,5 @@ All supported languages include example tree-sitter parsers and queries in the `
 Per code file, there should be two primary colors: the special color (Orange 5) and the normal color (Black 2). Their ratio should be 50/50. Other colors are used for exceptional scenarios so that they will stand out.
 
 First-class support for tree-sitter syntax highlighting. Second-class support for LSP highlighting.
+
+Obviously, colors should come from the Adwaita theme aka. color palette of GNOME Human Interface Guideline.
