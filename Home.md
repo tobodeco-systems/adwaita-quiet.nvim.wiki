@@ -4,4 +4,5 @@ All supported languages include example tree-sitter parsers and queries and prev
 
 - F#
 - OCaml
+- Python
 - Haskell
